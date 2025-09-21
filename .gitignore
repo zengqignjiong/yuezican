@@ -1,0 +1,48 @@
+# Gradle / Java
+.gradle/
+/build/
+**/build/
+/out/
+/*.jar
+/*.war
+/*.ear
+
+# IntelliJ
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Node / frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# macOS
+.DS_Store
+
+# logs
+.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+*.env
+*.local
+
+# Docker
+docker/*.env
+docker-compose.override.yml
+
+# Build outputs
+/yuezican/build/
+/yuezican/build/libs/
+
+# Misc
+Thumbs.db
+coverage/
+.nyc_output/
