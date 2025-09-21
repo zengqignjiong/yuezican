@@ -1,0 +1,61 @@
+plugins {
+	id 'java'
+	id 'org.springframework.boot' version '3.5.6'
+	id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.beautimix'
+version = '0.0.1-SNAPSHOT'
+description = 'yuezican project for Spring Boot'
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(17)
+	}
+}
+
+configurations {
+	compileOnly {
+		extendsFrom annotationProcessor
+	}
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+	// MyBatis Spring Boot starter (provides org.apache.ibatis.annotations)
+	implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.2'
+	compileOnly 'org.projectlombok:lombok'
+	developmentOnly 'org.springframework.boot:spring-boot-devtools'
+	runtimeOnly 'com.mysql:mysql-connector-j'
+	annotationProcessor 'org.projectlombok:lombok'
+	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+// Configuration and task for MyBatis Generator (MBG)
+configurations {
+	mbg
+}
+
+dependencies {
+	mbg 'org.mybatis.generator:mybatis-generator-core:1.4.0'
+	// Ensure MBG can load the JDBC driver at runtime
+	mbg 'com.mysql:mysql-connector-j:8.1.0'
+}
+
+task generateMybatis(type: JavaExec) {
+	group = 'codegen'
+	description = 'Run MyBatis Generator with src/main/resources/mybatis-generator-config.xml'
+	main = 'org.mybatis.generator.api.ShellRunner'
+	// include mbg and runtime classpath so JDBC driver and other dependencies are available
+	classpath = configurations.mbg + configurations.runtimeClasspath
+	args = ['-configfile', file('src/main/resources/mybatis-generator-config.xml').absolutePath, '-overwrite']
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+}

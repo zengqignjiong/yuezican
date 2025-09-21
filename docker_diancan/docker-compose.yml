@@ -1,0 +1,19 @@
+services:
+  yuezican-backend:
+    build:
+      context: ..
+      dockerfile: docker_diancan/Dockerfile.backend
+    environment:
+      # point to the existing mysql container on the external network
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql_prod:3306/yuezican?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: "E6YzT?x"
+      SPRING_PROFILES_ACTIVE: prod
+    ports:
+      - '8030:8030'
+    networks:
+      - web_network
+
+networks:
+  web_network:
+    external: true

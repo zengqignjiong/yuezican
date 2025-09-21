@@ -1,0 +1,16 @@
+如果不存在，mkdir -p /Users/jhon/deploy/nginx/html/yuezican
+同步文件命令
+rsync -av --delete /Users/jhon/Desktop/beautimix/diancan/yuezican-v3/dist/ /Users/jhon/deploy/nginx/html/yuezican/
+
+docker exec -it nginx_prod nginx -s reload
+
+cd /Users/jhon/Desktop/beautimix/diancan/docker
+
+
+docker compose down
+docker stop docker-yuezican-backend-1
+docker rm docker-yuezican-backend-1
+docker image rm docker-yuezican-backend:latest
+docker compose --build  -d up
+
+curl -s 'http://localhost:8030/api/menu/week?week=1' | jq

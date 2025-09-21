@@ -1,0 +1,247 @@
+2025-09-20T09:58:42.691+0800 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [-XX:MaxMetaspaceSize=384m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=UTF-8, -Duser.country=CN, -Duser.language=zh, -Duser.variant]
+2025-09-20T09:58:42.746+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun5
+2025-09-20T09:58:42.746+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.747+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:9ada:67de:8600:fbc0%utun5
+2025-09-20T09:58:42.747+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun4
+2025-09-20T09:58:42.747+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.747+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:2ae0:b185:5c5:7560%utun4
+2025-09-20T09:58:42.747+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun3
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:ce81:b1c:bd2c:69e%utun3
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun2
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:f575:e5bd:876d:d66d%utun2
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun1
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:bea6:75fb:bf5d:2b1f%utun1
+2025-09-20T09:58:42.748+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun0
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:bb8f:81b5:9fe5:6d12%utun0
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface llw0
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:7c0b:75ff:fe6c:ae08%llw0
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface awdl0
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:7c0b:75ff:fe6c:ae08%awdl0
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface en1
+2025-09-20T09:58:42.749+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /2409:8a55:35b6:c300:81f7:e65c:5ec2:d074%en1
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /2409:8a55:35b6:c300:ceb:fa45:f614:b5f9%en1
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:1c17:77aa:803f:aa4a%en1
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.1.27
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface en0
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:1c15:5def:abb3:7665%en0
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /183.238.7.99
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface lo0
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Ignoring remote address on loopback interface /fe80:0:0:0:0:0:0:1%lo0
+2025-09-20T09:58:42.750+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /0:0:0:0:0:0:0:1%lo0
+2025-09-20T09:58:42.751+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+2025-09-20T09:58:42.775+0800 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=92fc3e48-4911-47d0-a7d9-684df1c773e5,javaHome=/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home,javaVersion=17,javaVendor=Oracle Corporation,daemonRegistryDir=/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/daemon,pid=9387,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=CN,-Duser.language=zh,-Duser.variant]
+2025-09-20T09:58:42.788+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]].
+2025-09-20T09:58:42.794+0800 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Sat Sep 20 09:58:42 CST 2025, with address: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:42.794+0800 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:42.794+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=92fc3e48-4911-47d0-a7d9-684df1c773e5,javaHome=/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home,javaVersion=17,javaVendor=Oracle Corporation,daemonRegistryDir=/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/daemon,pid=9387,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=CN,-Duser.language=zh,-Duser.variant]
+2025-09-20T09:58:42.794+0800 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=92fc3e48-4911-47d0-a7d9-684df1c773e5,javaHome=/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home,javaVersion=17,javaVendor=Oracle Corporation,daemonRegistryDir=/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/daemon,pid=9387,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=CN,-Duser.language=zh,-Duser.variant]
+2025-09-20T09:58:42.798+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2025-09-20T09:58:42.800+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2025-09-20T09:58:42.802+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2025-09-20T09:58:42.802+0800 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2025-09-20T09:58:42.802+0800 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2025-09-20T09:58:42.806+0800 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2025-09-20T09:58:42.807+0800 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2025-09-20T09:58:42.807+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2025-09-20T09:58:42.813+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:52918 to /127.0.0.1:52917.
+2025-09-20T09:58:42.833+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: received class org.gradle.launcher.daemon.protocol.Build
+2025-09-20T09:58:42.833+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 21: Received non-IO message from client: Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}
+2025-09-20T09:58:42.834+0800 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}.
+2025-09-20T09:58:42.834+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican} with connection: socket connection from /127.0.0.1:52917 to /127.0.0.1:52918.
+2025-09-20T09:58:42.835+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:52917 to /127.0.0.1:52918] after 8.166666666666667E-4 minutes of idle
+2025-09-20T09:58:42.835+0800 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:42.835+0800 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:42.836+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2025-09-20T09:58:42.836+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2025-09-20T09:58:42.836+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2025-09-20T09:58:42.836+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2025-09-20T09:58:42.836+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2025-09-20T09:58:42.837+0800 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}. Dispatching build started information...
+2025-09-20T09:58:42.837+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 23: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@68dc0dc8
+2025-09-20T09:58:42.838+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, MallocNanoZone, ZDOTDIR, GIT_PAGER, TERM, LANG, VSCODE_GIT_IPC_HANDLE, COMMAND_MODE, VSCODE_GIT_ASKPASS_MAIN, GRADLE_USER_HOME, VSCODE_INJECTION, NVM_INC, COLORTERM, VSCODE_PROFILE_INITIALIZED, VSCODE_GIT_ASKPASS_EXTRA_ARGS, LOGNAME, VSCODE_GIT_ASKPASS_NODE, XPC_SERVICE_NAME, PWD, TERM_PROGRAM_VERSION, GIT_ASKPASS, __CFBundleIdentifier, NVM_CD_FLAGS, NVM_DIR, SHELL, TERM_PROGRAM, USER_ZDOTDIR, USER, TMPDIR, ORIGINAL_XDG_CURRENT_DESKTOP, SSH_AUTH_SOCK, XPC_FLAGS, __CF_USER_TEXT_ENCODING, NVM_BIN, HOME, SHLVL]
+2025-09-20T09:58:42.840+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2025-09-20T09:58:42.840+0800 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 9387). The daemon log file: /Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/daemon/8.14.3/daemon-9387.out.log
+2025-09-20T09:58:42.841+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}
+2025-09-20T09:58:42.841+0800 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2025-09-20T09:58:42.841+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy
+2025-09-20T09:58:42.841+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2025-09-20T09:58:42.841+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2025-09-20T09:58:42.841+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=92fc3e48-4911-47d0-a7d9-684df1c773e5,javaHome=/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home,javaVersion=17,javaVendor=Oracle Corporation,daemonRegistryDir=/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/daemon,pid=9387,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=CN,-Duser.language=zh,-Duser.variant]
+Using 8 worker leases.
+Received JVM installation metadata from '/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home': {JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home, JAVA_VERSION=17.0.16, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=17.0.16+12-LTS-247, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=17.0.16+12-LTS-247, VM_VENDOR=Oracle Corporation, OS_ARCH=aarch64}
+Watching the file system is configured to be enabled if available
+Now considering [/Users/jhon/Desktop/beautimix/diancan/yuezican] as hierarchies to watch
+File system watching is active
+Starting Build
+Settings evaluated using settings file '/Users/jhon/Desktop/beautimix/diancan/yuezican/settings.gradle'.
+Projects loaded. Root project using build file '/Users/jhon/Desktop/beautimix/diancan/yuezican/build.gradle'.
+Included projects: [root project 'yuezican']
+Evaluating root project 'yuezican' using build file '/Users/jhon/Desktop/beautimix/diancan/yuezican/build.gradle'.
+Caching disabled for Groovy DSL script compilation (cp_proj) because:
+  Build cache is disabled
+  Not worth caching.
+Compiling build file '/Users/jhon/Desktop/beautimix/diancan/yuezican/build.gradle' using SubsetScriptTransformer.
+Resolved plugin [id: 'java']
+Resolved plugin [id: 'org.springframework.boot', version: '3.5.6']
+Resolved plugin [id: 'io.spring.dependency-management', version: '1.1.7']
+Applying dependency management to configuration 'annotationProcessor' in project 'yuezican'
+Applying dependency management to configuration 'apiElements' in project 'yuezican'
+Applying dependency management to configuration 'archives' in project 'yuezican'
+Applying dependency management to configuration 'bootArchives' in project 'yuezican'
+Applying dependency management to configuration 'compileClasspath' in project 'yuezican'
+Applying dependency management to configuration 'compileOnly' in project 'yuezican'
+Applying dependency management to configuration 'default' in project 'yuezican'
+Applying dependency management to configuration 'developmentOnly' in project 'yuezican'
+Applying dependency management to configuration 'implementation' in project 'yuezican'
+Applying dependency management to configuration 'mainSourceElements' in project 'yuezican'
+Applying dependency management to configuration 'productionRuntimeClasspath' in project 'yuezican'
+Applying dependency management to configuration 'runtimeClasspath' in project 'yuezican'
+Applying dependency management to configuration 'runtimeElements' in project 'yuezican'
+Applying dependency management to configuration 'runtimeOnly' in project 'yuezican'
+Applying dependency management to configuration 'testAndDevelopmentOnly' in project 'yuezican'
+Applying dependency management to configuration 'testAnnotationProcessor' in project 'yuezican'
+Applying dependency management to configuration 'testCompileClasspath' in project 'yuezican'
+Applying dependency management to configuration 'testCompileOnly' in project 'yuezican'
+Applying dependency management to configuration 'testImplementation' in project 'yuezican'
+Applying dependency management to configuration 'testResultsElementsForTest' in project 'yuezican'
+Applying dependency management to configuration 'testRuntimeClasspath' in project 'yuezican'
+Applying dependency management to configuration 'testRuntimeOnly' in project 'yuezican'
+Caching disabled for Groovy DSL script compilation (proj) because:
+  Build cache is disabled
+  Not worth caching.
+Compiling build file '/Users/jhon/Desktop/beautimix/diancan/yuezican/build.gradle' using BuildScriptTransformer.
+All projects evaluated.
+Task name matched 'test'
+Selected primary task 'test' from project :
+Starting process 'command '/usr/libexec/java_home''. Working directory: /Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/daemon/8.14.3 Command: /usr/libexec/java_home -V
+Successfully started process 'command '/usr/libexec/java_home''
+Resolving global dependency management for project 'yuezican'
+Resource missing. [HTTP GET: https://repo.maven.apache.org/maven2/org/mybatis/spring/boot/mybatis-spring-boot-starter/3.1.2/mybatis-spring-boot-starter-3.1.2.pom]
+Excluding [com.google.protobuf:protobuf-java]
+Excluding []
+Excluding []
+Excluding []
+Excluding []
+Excluding []
+Tasks to be executed: [task ':compileJava', task ':processResources', task ':classes', task ':compileTestJava', task ':processTestResources', task ':testClasses', task ':test']
+Tasks that were excluded: []
+Resolve mutations for :compileJava (Thread[Execution worker Thread 2,5,main]) started.
+:compileJava (Thread[Execution worker Thread 2,5,main]) started.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Could not resolve all files for configuration ':compileClasspath'.
+   > Could not find org.mybatis.spring.boot:mybatis-spring-boot-starter:3.1.2.
+     Required by:
+         root project :
+   > Could not find org.mybatis.spring.boot:mybatis-spring-boot-starter:3.1.2.
+     Required by:
+         root project : > com.github.pagehelper:pagehelper-spring-boot-starter:1.4.6
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 6s
+1 actionable task: 1 executed
+Watched directory hierarchies: [/Users/jhon/Desktop/beautimix/diancan/yuezican]
+2025-09-20T09:58:48.051+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2025-09-20T09:58:48.061+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2025-09-20T09:58:48.061+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:52917 to /127.0.0.1:52918]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@18888ee8 with state StopRequested
+2025-09-20T09:58:48.061+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:52917 to /127.0.0.1:52918]
+2025-09-20T09:58:48.061+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to command completed and stop requested. The daemon is not running a build
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon has stopped.
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@6da39cad]
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 20: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@6da39cad]
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2025-09-20T09:58:48.062+0800 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:48.062+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2025-09-20T09:58:48.063+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2025-09-20T09:58:48.063+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2025-09-20T09:58:48.063+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2025-09-20T09:58:48.066+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=88928a77-2e4b-447f-ad22-2e3610c831c1, currentDir=/Users/jhon/Desktop/beautimix/diancan/yuezican}
+2025-09-20T09:58:48.066+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.CleanUpVirtualFileSystemAfterBuild] Cleaning virtual file system after build finished
+2025-09-20T09:58:48.080+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: received class org.gradle.launcher.daemon.protocol.CloseInput
+2025-09-20T09:58:48.081+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 21: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@61e73dd
+2025-09-20T09:58:48.081+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: received class org.gradle.launcher.daemon.protocol.Finished
+2025-09-20T09:58:48.081+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 21: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@8d0854b
+2025-09-20T09:58:48.081+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@8d0854b
+2025-09-20T09:58:48.081+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 20: stopping connection
+2025-09-20T09:58:48.085+0800 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2025-09-20T09:58:48.085+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: received null
+2025-09-20T09:58:48.085+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 21: Received end-of-input from client.
+2025-09-20T09:58:48.085+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 20: stopping connection
+2025-09-20T09:58:48.086+0800 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for jars (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/jars-9)
+2025-09-20T09:58:48.086+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on jars (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/jars-9).
+2025-09-20T09:58:48.086+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] jars (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/jars-9) has last been fully cleaned up 0 hours ago
+2025-09-20T09:58:48.086+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for jars (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/jars-9) as it is not yet due
+2025-09-20T09:58:48.086+0800 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file content cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/fileContent)
+2025-09-20T09:58:48.086+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file content cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/fileContent).
+2025-09-20T09:58:48.086+0800 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Closing VFS, dropping state
+2025-09-20T09:58:48.087+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache Generated Gradle JARs cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/generated-gradle-jars) was closed 0 times.
+2025-09-20T09:58:48.087+0800 [DEBUG] [org.gradle.internal.watch.registry.impl.DefaultFileWatcherRegistry] Finished listening to file system change events
+2025-09-20T09:58:48.087+0800 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for artifact cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/modules-2)
+2025-09-20T09:58:48.087+0800 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifact.bin (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/modules-2/metadata-2.107/module-artifact.bin)
+2025-09-20T09:58:48.087+0800 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-metadata.bin (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/modules-2/metadata-2.107/module-metadata.bin)
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache resource-at-url.bin (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/modules-2/metadata-2.107/resource-at-url.bin)
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on artifact cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/modules-2).
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] artifact cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/modules-2) has last been fully cleaned up 0 hours ago
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for artifact cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/modules-2) as it is not yet due
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] groovy-dsl (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/groovy-dsl) has last been fully cleaned up 0 hours ago
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for groovy-dsl (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/groovy-dsl) as it is not yet due
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache groovy-dsl (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/groovy-dsl) was closed 0 times.
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Artifact transforms cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/transforms) has last been fully cleaned up 0 hours ago
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for Artifact transforms cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/transforms) as it is not yet due
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache Artifact transforms cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/transforms) was closed 0 times.
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for journal cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/journal-1)
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache file-access.bin (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/journal-1/file-access.bin)
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on journal cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/journal-1).
+2025-09-20T09:58:48.088+0800 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file hash cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/fileHashes)
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache fileHashes.bin (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/fileHashes/fileHashes.bin)
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache resourceHashesCache.bin (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/fileHashes/resourceHashesCache.bin)
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file hash cache (/Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches/8.14.3/fileHashes).
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Build operation 'Deleting unused version-specific caches in /Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches' started
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Completing Build operation 'Deleting unused version-specific caches in /Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches'
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Build operation 'Deleting unused version-specific caches in /Users/jhon/Desktop/beautimix/diancan/yuezican/.gradle-temp/caches' completed
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2025-09-20T09:58:48.089+0800 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:48.089+0800 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:48.090+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2025-09-20T09:58:48.090+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2025-09-20T09:58:48.090+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2025-09-20T09:58:48.090+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2025-09-20T09:58:48.090+0800 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] File lock listener thread completed.
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.
+2025-09-20T09:58:48.091+0800 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [7a5f3a97-2be7-44ce-bf77-5eb0db515a0c port:52917, addresses:[localhost/127.0.0.1]]
+2025-09-20T09:58:48.091+0800 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] VM shutdown hook was unable to remove the daemon address from the registry. It will be cleaned up later.
+java.lang.IllegalStateException: Cannot start managing file contention because this handler has been closed.
+	at org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler.assertNotStopped(DefaultFileLockContentionHandler.java:248)
+	at org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler.reservePort(DefaultFileLockContentionHandler.java:286)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:124)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:106)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:101)
+	at org.gradle.cache.internal.OnDemandFileAccess.updateFile(OnDemandFileAccess.java:51)
+	at org.gradle.cache.internal.FileBackedObjectHolder.update(FileBackedObjectHolder.java:77)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.lambda$update$0(FileIntegrityViolationSuppressingObjectHolderDecorator.java:48)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.doUpdate(FileIntegrityViolationSuppressingObjectHolderDecorator.java:58)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.update(FileIntegrityViolationSuppressingObjectHolderDecorator.java:48)
+	at org.gradle.launcher.daemon.registry.PersistentDaemonRegistry.remove(PersistentDaemonRegistry.java:133)
+	at org.gradle.launcher.daemon.server.Daemon$1.run(Daemon.java:133)
+	at java.base/java.lang.Thread.run(Thread.java:842)
